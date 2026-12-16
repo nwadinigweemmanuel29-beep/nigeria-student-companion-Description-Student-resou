@@ -15,3 +15,18 @@
 
 .previous-results{margin-top:18px;padding:14px;background:#f8f9fc;border:1px solid #edf0f5;border-radius:11px}.previous-heading{display:flex;justify-content:space-between;gap:10px;font-size:11px}.previous-heading span{font-size:9px;color:#8a95a6}.previous-fields{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:10px}.previous-fields label{font-size:10px;color:#788499;font-weight:700}.previous-fields input{display:block;width:100%;margin-top:5px;border:1px solid #e3e8ef;border-radius:8px;padding:9px;font-size:11px;background:#fff;color:#29354b}
 @media(max-width:620px){.previous-fields{grid-template-columns:1fr}}
+
+.university-search-panel{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:25px;box-shadow:var(--shadow)}
+.university-search-intro{display:flex;gap:14px;align-items:flex-start}
+.university-search-icon{width:43px;height:43px;flex:0 0 43px;border-radius:12px;background:#eef2fb;color:#425f95;display:grid;place-items:center;font-size:27px}
+.university-search-intro h3{font-size:19px;margin:1px 0 5px}
+.university-search-intro p{font-size:12px;color:var(--muted);margin:0;max-width:650px}
+.university-counts{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:22px 0}
+.university-counts div{background:#f6f8fb;border:1px solid #edf0f5;border-radius:12px;padding:15px;text-align:center;display:flex;flex-direction:column}
+.university-counts strong{font:800 25px Manrope;color:var(--navy)}
+.university-counts span{font-size:10px;color:#778399;font-weight:700}
+.university-filter-links{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:20px}
+.university-filter-links a{border:1px solid var(--line);border-radius:10px;padding:13px;display:flex;flex-direction:column;gap:7px}
+.university-filter-links a span{font-size:11px;color:#657188}
+.university-filter-links a strong{font-size:11px;color:#9a742f}
+@media(max-width:620px){.university-search-panel{padding:18px}.university-filter-links{grid-template-columns:1fr}.university-counts strong{font-size:22px}}
